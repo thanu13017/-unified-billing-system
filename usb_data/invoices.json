@@ -1,0 +1,17 @@
+[
+    {
+        "id": "INV-D7C055F",
+        "number": "USB-20261222-001",
+        "customer_id": "CUS-47CD59F",
+        "customer_name": "manjula",
+        "item_name": "jio",
+        "quantity": 1.0,
+        "unit_price": 349.0,
+        "subtotal": 349.0,
+        "discount": 0.0,
+        "tax_rate": 18.0,
+        "tax": 62.82,
+        "total": 411.82,
+        "date": "2026-12-22"
+    }
+]

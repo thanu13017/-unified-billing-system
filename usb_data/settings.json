@@ -1,0 +1,6 @@
+{
+    "business_name": "Unified Billing System",
+    "currency": "₹",
+    "tax_rate": 18.0,
+    "invoice_prefix": "UBS"
+}

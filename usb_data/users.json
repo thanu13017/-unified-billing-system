@@ -1,0 +1,8 @@
+[
+    {
+        "id": "USR-72630EE",
+        "username": "admin",
+        "password": "scrypt:32768:8:1$BMzm0axmpeN95xsF$8e271dda74d704a678c3ee84bd445e837c062a1bea577c37992db9c6a19fac33dcfb449d68f4ec670fd8553f3f745c6f574dcbc84b16e2363d35ecc03c210f71",
+        "role": "Admin"
+    }
+]
